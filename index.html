@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELEVATE | Premium Fitness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a1a1a',
+                        secondary: '#2b2b2b',
+                        accent: '#d4af37',
+                        light: '#f5f5f5',
+                        dark: '#121212',
+                    },
+                    transitionProperty: {
+                        'height': 'height',
+                        'spacing': 'margin, padding',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        display: ['Oswald', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+</head>
+<body class="bg-primary text-light font-sans">
+    <nav class="fixed w-full bg-dark bg-opacity-90 z-50 transition-all-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold text-accent font-display tracking-wider">ELEVATE</a>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-light focus:outline-none">
+                        .<i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-light hover:text-accent">Home</a>
+                    <a href="#about" class="nav-link text-light hover:text-accent">About</a>
+                    <a href="#services" class="nav-link text-light hover:text-accent">Services</a>
+                    <a href="#trainers" class="nav-link text-light hover:text-accent">Trainers</a>
+                    <a href="#testimonials" class="nav-link text-light hover:text-accent">Testimonials</a>
+                    <a href="#contact" class="nav-link text-light hover:text-accent">Contact</a>
+                </div>
+                
+                <div class="hidden md:block">
+                    <a href="#contact" class="bg-accent text-dark px-6 py-2 rounded-full font-medium hover:bg-opacity-90 transition-all-300">Join Now</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-secondary py-4 px-6 transition-all-500">
+            <div class="flex flex-col space-y-4">
+                <a href="#home" class="nav-link text-light hover:text-accent">Home</a>
+                <a href="#about" class="nav-link text-light hover:text-accent">About</a>
+                <a href="#services" class="nav-link text-light hover:text-accent">Services</a>
+                <a href="#trainers" class="nav-link text-light hover:text-accent">Trainers</a>
+                <a href="#testimonials" class="nav-link text-light hover:text-accent">Testimonials</a>
+                <a href="#contact" class="nav-link text-light hover:text-accent">Contact</a>
+                <a href="#contact" class="bg-accent text-dark px-6 py-2 rounded-full font-medium text-center hover:bg-opacity-90 transition-all-300">Join Now</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6 py-20">
+            <div class="max-w-2xl">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 font-display leading-tight">
+                    <span class="text-accent">ELEVATE</span> YOUR FITNESS JOURNEY
+                </h1>
+                <p class="text-xl mb-10 opacity-90 leading-relaxed">
+                    Transform your body and mind with our premium training programs and state-of-the-art facilities.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#contact" class="bg-accent text-dark px-8 py-3 rounded-full font-bold text-center hover:bg-opacity-90 transition-all-300">
+                        START TODAY
+                    </a>
+                    <a href="#services" class="border-2 border-accent text-accent px-8 py-3 rounded-full font-bold text-center hover:bg-accent hover:bg-opacity-10 transition-all-300">
+                        OUR SERVICES
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-secondary">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <h2 class="text-4xl font-bold mb-6 font-display">
+                        ABOUT <span class="text-accent">ELEVATE</span>
+                    </h2>
+                    <p class="text-lg mb-6 opacity-90 leading-relaxed">
+                        Founded in 2015, ELEVATE has been at the forefront of fitness innovation, helping thousands of clients achieve their health and wellness goals.
+                    </p>
+                    <p class="text-lg mb-8 opacity-90 leading-relaxed">
+                        Our 15,000 sqft facility features cutting-edge equipment, expert trainers, and a supportive community that pushes you to be your best.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="border-l-4 border-accent pl-4 py-2">
+                            <h3 class="text-2xl font-bold mb-2">15+</h3>
+                            <p class="opacity-80">Expert Trainers</p>
+                        </div>
+                        <div class="border-l-4 border-accent pl-4 py-2">
+                            <h3 class="text-2xl font-bold mb-2">24/7</h3>
+                            <p class="opacity-80">Access</p>
+                        </div>
+                        <div class="border-l-4 border-accent pl-4 py-2">
+                            <h3 class="text-2xl font-bold mb-2">50+</h3>
+                            <p class="opacity-80">Classes Weekly</p>
+                        </div>
+                        <div class="border-l-4 border-accent pl-4 py-2">
+                            <h3 class="text-2xl font-bold mb-2">5K+</h3>
+                            <p class="opacity-80">Members</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <div class="relative h-96 w-full bg-gray-800 rounded-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1075&q=80" 
+                             alt="Gym interior" 
+                             class="absolute inset-0 w-full h-full object-cover opacity-90 transition-all-500 hover:opacity-100 hover:scale-105">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-accent p-6 text-dark rounded-lg shadow-lg hidden lg:block">
+                        <h3 class="text-xl font-bold mb-2">Since 2015</h3>
+                        <p class="font-medium">8 years of excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-primary">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 font-display">OUR <span class="text-accent">SERVICES</span></h2>
+                <p class="max-w-2xl mx-auto text-lg opacity-90">Premium training programs tailored to your individual needs and goals.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Service 1 -->
+                <div class="group relative overflow-hidden rounded-lg bg-secondary transition-all-500 hover:shadow-xl">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" 
+                             alt="Personal Training" 
+                             class="w-full h-full object-cover transition-all-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-8">
+                        <div class="w-14 h-14 bg-accent rounded-full flex items-center justify-center mb-6 text-dark text-2xl">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Personal Training</h3>
+                        <p class="opacity-90 mb-6">One-on-one sessions with our certified trainers for maximum results.</p>
+                        <a href="#" class="text-accent font-medium flex items-center group-hover:underline">
+                            Learn more <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="group relative overflow-hidden rounded-lg bg-secondary transition-all-500 hover:shadow-xl">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                             alt="Group Classes" 
+                             class="w-full h-full object-cover transition-all-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-8">
+                        <div class="w-14 h-14 bg-accent rounded-full flex items-center justify-center mb-6 text-dark text-2xl">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Group Classes</h3>
+                        <p class="opacity-90 mb-6">High-energy classes designed to challenge and motivate you.</p>
+                        <a href="#" class="text-accent font-medium flex items-center group-hover:underline">
+                            Learn more <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="group relative overflow-hidden rounded-lg bg-secondary transition-all-500 hover:shadow-xl">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Nutrition Planning" 
+                             class="w-full h-full object-cover transition-all-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-8">
+                        <div class="w-14 h-14 bg-accent rounded-full flex items-center justify-center mb-6 text-dark text-2xl">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Nutrition Planning</h3>
+                        <p class="opacity-90 mb-6">Custom meal plans to complement your training regimen.</p>
+                        <a href="#" class="text-accent font-medium flex items-center group-hover:underline">
+                            Learn more <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Equipment Section -->
+    <section class="py-20 bg-dark">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 font-display">PREMIUM <span class="text-accent">EQUIPMENT</span></h2>
+                <p class="max-w-2xl mx-auto text-lg opacity-90">Train with the best tools in the industry</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Equipment 1 -->
+                <div class="equipment-item relative h-64 rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Treadmills" 
+                         class="w-full h-full object-cover">
+                    <div class="equipment-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-6">
+                        <h3 class="text-xl font-bold text-center text-accent">Technogym Treadmills</h3>
+                    </div>
+                </div>
+                
+                <!-- Equipment 2 -->
+                <div class="equipment-item relative h-64 rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Free Weights" 
+                         class="w-full h-full object-cover">
+                    <div class="equipment-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-6">
+                        <h3 class="text-xl font-bold text-center text-accent">Rogue Free Weights</h3>
+                    </div>
+                </div>
+                
+                <!-- Equipment 3 -->
+                <div class="equipment-item relative h-64 rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Functional Training" 
+                         class="w-full h-full object-cover">
+                    <div class="equipment-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-6">
+                        <h3 class="text-xl font-bold text-center text-accent">Functional Training Zone</h3>
+                    </div>
+                </div>
+                
+                <!-- Equipment 4 -->
+                <div class="equipment-item relative h-64 rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Recovery" 
+                         class="w-full h-full object-cover">
+                    <div class="equipment-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center p-6">
+                        <h3 class="text-xl font-bold text-center text-accent">Recovery Station</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Trainers Section -->
+    <section id="trainers" class="py-20 bg-secondary">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 font-display">MEET OUR <span class="text-accent">TRAINERS</span></h2>
+                <p class="max-w-2xl mx-auto text-lg opacity-90">Certified professionals dedicated to your success</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Trainer 1 -->
+                <div class="group relative overflow-hidden rounded-lg transition-all-500 hover:shadow-xl">
+                    <div class="h-96 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                             alt="Trainer Alex" 
+                             class="w-full h-full object-cover transition-all-500 group-hover:scale-105">
+                    </div>
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6">
+                        <h3 class="text-2xl font-bold text-light">Alex Morgan</h3>
+                        <p class="text-accent mb-2">Strength & Conditioning</p>
+                        <p class="text-light opacity-90 text-sm">10+ years experience</p>
+                    </div>
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all-500 p-6">
+                        <div class="text-center">
+                            <h3 class="text-2xl font-bold text-accent mb-4">Alex Morgan</h3>
+                            <p class="text-light mb-4">Specializes in Olympic weightlifting and functional strength training.</p>
+                            <div class="flex justify-center space-x-4">
+                                <a href="#" class="text-light hover:text-accent transition-all-300"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="text-light hover:text-accent transition-all-300"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="text-light hover:text-accent transition-all-300"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trainer 2 -->
+                <div class="group relative overflow-hidden rounded-lg transition-all-500 hover:shadow-xl">
+                    <div class="h-96 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                             alt="Trainer Sarah" 
+                             class="w-full h-full object-cover transition-all-500 group-hover:scale-105">
+                    </div>
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6">
+                        <h3 class="text-2xl font-bold text-light">Sarah Johnson</h3>
+                        <p class="text-accent mb-2">Yoga & Mobility</p>
+                        <p class="text-light opacity-90 text-sm">8+ years experience</p>
+                    </div>
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all-500 p-6">
+                        <div class="text-center">
+                            <h3 class="text-2xl font-bold text-accent mb-4">Sarah Johnson</h3>
+                            <p class="text-light mb-4">Expert in yoga therapy and functional movement patterns.</p>
+                            <div class="flex justify-center space-x-4">
+                                <a href="#" class="text-light hover:text-accent transition-all-300"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="text-light hover:text-accent transition-all-300"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="text-light hover:text-accent transition-all-300"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trainer 3 -->
+                <div class="group relative overflow-hidden rounded-lg transition-all-500 hover:shadow-xl">
+                    <div class="h-96 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                             alt="Trainer Mike" 
+                             class="w-full h-full object-cover transition-all-500 group-hover:scale-105">
+                    </div>
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-6">
+                        <h3 class="text-2xl font-bold text-light">Mike Rodriguez</h3>
+                        <p class="text-accent mb-2">HIIT & Boxing</p>
+                        <p class="text-light opacity-90 text-sm">12+ years experience</p>
+                    </div>
+                    <div class="absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all-500 p-6">
+                        <div class="text-center">
+                            <h3 class="text-2xl font-bold text-accent mb-4">Mike Rodriguez</h3>
+                            <p class="text-light mb-4">Former professional boxer turned fitness coach.</p>
+                            <div class="flex justify-center space-x-4">
+                                <a href="#" class="text-light hover:text-accent transition-all-300"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="text-light hover:text-accent transition-all-300"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="text-light hover:text-accent transition-all-300"><i class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-primary">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 font-display">SUCCESS <span class="text-accent">STORIES</span></h2>
+                <p class="max-w-2xl mx-auto text-lg opacity-90">Hear from our members</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-item bg-secondary p-8 rounded-lg transition-all-500 hover:shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Jessica" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Jessica T.</h4>
+                            <p class="text-accent text-sm">Member since 2019</p>
+                        </div>
+                    </div>
+                    <p class="opacity-90 italic mb-6">
+                        "ELEVATE transformed my approach to fitness. The trainers are knowledgeable and the community is incredibly supportive."
+                    </p>
+                    <div class="text-accent">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-item bg-secondary p-8 rounded-lg transition-all-500 hover:shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="David" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">David P.</h4>
+                            <p class="text-accent text-sm">Member since 2020</p>
+                        </div>
+                    </div>
+                    <p class="opacity-90 italic mb-6">
+                        "I've tried many gyms before, but none compare to ELEVATE. The equipment is top-notch and the trainers really care about your progress."
+                    </p>
+                    <div class="text-accent">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-item bg-secondary p-8 rounded-lg transition-all-500 hover:shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Maria" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Maria G.</h4>
+                            <p class="text-accent text-sm">Member since 2021</p>
+                        </div>
+                    </div>
+                    <p class="opacity-90 italic mb-6">
+                        "The nutrition planning service changed my life. Combined with the training programs, I've never felt better in my 40s!"
+                    </p>
+                    <div class="text-accent">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="py-20 bg-dark">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6 font-display">READY TO <span class="text-accent">TRANSFORM</span> YOUR LIFE?</h2>
+            <p class="text-xl max-w-2xl mx-auto mb-10 opacity-90">
+                Take the first step towards a healthier, stronger you. Our team is ready to guide you on your fitness journey.
+            </p>
+            <a href="#contact" class="bg-accent text-dark px-8 py-4 rounded-full font-bold text-lg hover:bg-opacity-90 transition-all-300 inline-block">
+                GET STARTED TODAY
+            </a>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-secondary">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <h2 class="text-4xl font-bold mb-6 font-display">GET IN <span class="text-accent">TOUCH</span></h2>
+                    <p class="text-lg mb-8 opacity-90 leading-relaxed">
+                        Have questions about memberships, classes, or personal training? Fill out the form and we'll get back to you within 24 hours.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-accent text-dark p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Location</h3>
+                                <p class="opacity-90">123 Fitness Avenue, Health City, HC 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-accent text-dark p-3 rounded-full mr-4">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Phone</h3>
+                                <p class="opacity-90">(555) 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-accent text-dark p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Email</h3>
+                                <p class="opacity-90">info@elevatefitness.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-accent text-dark p-3 rounded-full mr-4">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg mb-1">Hours</h3>
+                                <p class="opacity-90">Open 24/7 for members</p>
+                                <p class="opacity-90">Staffed: Mon-Fri 6AM-10PM, Sat-Sun 8AM-8PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <form class="bg-primary p-8 rounded-lg">
+                        <div class="mb-6">
+                            <label for="name" class="block mb-2 font-medium">Your Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 bg-dark border border-gray-700 rounded-lg focus:outline-none focus:border-accent transition-all-300" placeholder="John Doe">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="email" class="block mb-2 font-medium">Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 bg-dark border border-gray-700 rounded-lg focus:outline-none focus:border-accent transition-all-300" placeholder="john@example.com">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="phone" class="block mb-2 font-medium">Phone Number</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-3 bg-dark border border-gray-700 rounded-lg focus:outline-none focus:border-accent transition-all-300" placeholder="(555) 123-4567">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="interest" class="block mb-2 font-medium">I'm interested in</label>
+                            <select id="interest" class="w-full px-4 py-3 bg-dark border border-gray-700 rounded-lg focus:outline-none focus:border-accent transition-all-300">
+                                <option value="">Select an option</option>
+                                <option value="membership">Membership</option>
+                                <option value="personal-training">Personal Training</option>
+                                <option value="group-classes">Group Classes</option>
+                                <option value="nutrition">Nutrition Planning</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block mb-2 font-medium">Your Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-3 bg-dark border border-gray-700 rounded-lg focus:outline-none focus:border-accent transition-all-300" placeholder="Tell us about your fitness goals..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-accent text-dark py-4 rounded-full font-bold hover:bg-opacity-90 transition-all-300">
+                            SEND MESSAGE
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-dark py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#" class="text-2xl font-bold text-accent font-display tracking-wider">ELEVATE</a>
+                    <p class="mt-2 opacity-80">Premium fitness for extraordinary results</p>
+                </div>
+                
+                <div class="flex space-x-6 mb-6 md:mb-0">
+                    <a href="#" class="text-light hover:text-accent transition-all-300 text-xl"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-light hover:text-accent transition-all-300 text-xl"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-light hover:text-accent transition-all-300 text-xl"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-light hover:text-accent transition-all-300 text-xl"><i class="fab fa-youtube"></i></a>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <p class="opacity-80">&copy; 2023 ELEVATE Fitness. All rights reserved.</p>
+                    <div class="mt-2 flex space-x-4 justify-center md:justify-end">
+                        <a href="#" class="text-light hover:text-accent transition-all-300 text-sm">Privacy Policy</a>
+                        <a href="#" class="text-light hover:text-accent transition-all-300 text-sm">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
